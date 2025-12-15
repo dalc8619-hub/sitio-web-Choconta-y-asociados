@@ -27,38 +27,47 @@
         .font-subtitle { font-family: 'Montserrat', sans-serif; }
         .font-body { font-family: 'Open Sans', sans-serif; }
 
-        /* ESTILO CORREGIDO: AHORA APUNTA A .PNG Y USA COLOR DE FONDO DE RESPALDO */
+        /* Estilo para Hero Section (FONDO OSCURO GARANTIZADO) */
         .hero-background {
-            background-image: url('placeholder-imagen-corporativa-sobria.png'); /* ¡CORREGIDO A .png! */
-            background-color: #1C2C4A; /* GARANTIZA FONDO OSCURO */
+            background-image: url('placeholder-imagen-corporativa-sobria.png'); 
+            background-color: #1C2C4A; 
             background-size: cover;
             background-position: center;
+        }
+        /* Clase de transición para el header */
+        #mainHeader {
+            transition: background-color 0.4s ease, box-shadow 0.4s ease;
+        }
+        /* Clase que JS agregará al hacer scroll */
+        .scrolled {
+            background-color: #1C2C4A !important;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
         }
     </style>
 </head>
 
 <body class="font-body antialiased bg-gray-50">
 
-    <header class="sticky top-0 z-50 pt-4"> 
+    <header id="mainHeader" class="sticky top-0 z-50 pt-4"> 
         <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex justify-between items-center">
-            <a href="#" class="font-title text-2xl font-bold text-white tracking-wider">
+            <a href="#" class="font-title text-2xl font-bold text-primary tracking-wider transition-colors duration-400">
                 Chocontá & Asociados
             </a>
 
             <div class="hidden lg:flex space-x-8 items-center">
-                <a href="#inicio" class="font-subtitle text-sm text-white hover:text-accent transition duration-300 uppercase tracking-wider">Inicio</a>
-                <a href="#firma" class="font-subtitle text-sm text-white hover:text-accent transition duration-300 uppercase tracking-wider">La Firma</a>
-                <a href="#juridicos" class="font-subtitle text-sm text-white hover:text-accent transition duration-300 uppercase tracking-wider">Servicios Jurídicos</a>
-                <a href="#contables" class="font-subtitle text-sm text-white hover:text-accent transition duration-300 uppercase tracking-wider">Servicios Contables</a>
-                <a href="#equipo" class="font-subtitle text-sm text-white hover:text-accent transition duration-300 uppercase tracking-wider">Equipo</a>
-                <a href="#contacto" class="font-subtitle text-sm text-white hover:text-accent transition duration-300 uppercase tracking-wider">Contacto</a>
+                <a href="#inicio" class="font-subtitle text-sm text-primary hover:text-accent transition-colors duration-400 uppercase tracking-wider">Inicio</a>
+                <a href="#firma" class="font-subtitle text-sm text-primary hover:text-accent transition-colors duration-400 uppercase tracking-wider">La Firma</a>
+                <a href="#juridicos" class="font-subtitle text-sm text-primary hover:text-accent transition-colors duration-400 uppercase tracking-wider">Servicios Jurídicos</a>
+                <a href="#contables" class="font-subtitle text-sm text-primary hover:text-accent transition-colors duration-400 uppercase tracking-wider">Servicios Contables</a>
+                <a href="#equipo" class="font-subtitle text-sm text-primary hover:text-accent transition-colors duration-400 uppercase tracking-wider">Equipo</a>
+                <a href="#contacto" class="font-subtitle text-sm text-primary hover:text-accent transition-colors duration-400 uppercase tracking-wider">Contacto</a>
                 <a href="#contacto" class="color-accent text-white font-subtitle text-sm px-6 py-3 rounded-sm shadow-md uppercase tracking-wider 
                     transition-all duration-300 transform hover:-translate-y-1 hover:shadow-xl hover:brightness-110">
                     Agendar Consulta Estratégica
                 </a>
             </div>
 
-            <button class="lg:hidden text-white text-2xl" aria-label="Abrir Menú">
+            <button class="lg:hidden text-primary text-2xl transition-colors duration-400" aria-label="Abrir Menú">
                 <i class="fas fa-bars"></i>
             </button>
         </nav>
@@ -95,7 +104,7 @@
                 </h2>
                 <span class="block w-20 h-1 color-accent mx-auto mb-10"></span>
                 <p class="text-secondary text-lg leading-relaxed max-w-3xl mx-auto">
-                    En Chocontá & Asociados, entendemos que el éxito se construye sobre dos pilares inseparables: la protección legal inquebrantable de su patrimonio y la eficiencia tributaria y contable de sus operaciones. Nuestra firma, con una base de profesionalismo e integridad, ofrece la tranquilidad de contar con soluciones diseñadas para el presente y el futuro.
+                    En **Chocontá & Asociados**, entendemos que el éxito se construye sobre dos pilares inseparables: la **protección legal inquebrantable** de su patrimonio y la **eficiencia tributaria y contable** de sus operaciones. Nuestra firma, con una base de **profesionalismo** e **integridad**, ofrece la tranquilidad de contar con soluciones diseñadas para el presente y el futuro.
                 </p>
                 <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-10">
                     <div class="p-6 bg-white shadow-md transition duration-300 hover:shadow-xl">
@@ -244,9 +253,9 @@
             <div>
                 <h4 class="font-subtitle text-lg text-accent mb-4 uppercase">Contacto</h4>
                 <ul class="space-y-2 text-gray-400 text-sm">
-                    <li><i class="fas fa-map-marker-alt mr-2"></i> Calle 16B # 13 - 11, Fusagasugá</li>
-                    <li><i class="fas fa-phone mr-2"></i> +57 301 2304799</li>
-                    <li><i class="fas fa-envelope mr-2"></i> gradivacolombia@gmail.com</li>
+                    <li><i class="fas fa-map-marker-alt mr-2"></i> Calle 123 # 45 - 67, Bogotá D.C.</li>
+                    <li><i class="fas fa-phone mr-2"></i> +57 (601) 123 4567</li>
+                    <li><i class="fas fa-envelope mr-2"></i> info@chocontaasociados.com</li>
                 </ul>
             </div>
 
@@ -278,5 +287,39 @@
         </div>
     </footer>
 
+    <script>
+        const header = document.getElementById('mainHeader');
+        const logo = header.querySelector('a:first-child');
+        const navLinks = header.querySelectorAll('.hidden a:not(.color-accent)');
+        const mobileIcon = header.querySelector('button i');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                // Header se vuelve AZUL MARINO
+                header.classList.add('scrolled');
+                // Logo y enlaces se vuelven BLANCOS
+                logo.classList.remove('text-primary');
+                logo.classList.add('text-white');
+                mobileIcon.classList.remove('text-primary');
+                mobileIcon.classList.add('text-white');
+                navLinks.forEach(link => {
+                    link.classList.remove('text-primary');
+                    link.classList.add('text-white');
+                });
+            } else {
+                // Header vuelve a TRANSPARENTE
+                header.classList.remove('scrolled');
+                // Logo y enlaces vuelven a ser OSCUROS (text-primary)
+                logo.classList.remove('text-white');
+                logo.classList.add('text-primary');
+                mobileIcon.classList.remove('text-white');
+                mobileIcon.classList.add('text-primary');
+                navLinks.forEach(link => {
+                    link.classList.remove('text-white');
+                    link.classList.add('text-primary');
+                });
+            }
+        });
+    </script>
 </body>
 </html>
