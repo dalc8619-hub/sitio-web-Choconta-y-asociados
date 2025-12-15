@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chocontá & Asociados | Gestión Legal y Contable Integral</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@600&family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* Definiciones de color corporativo */
+        .color-primary { background-color: #1C2C4A; }
+        .text-primary { color: #1C2C4A; }
+        .border-primary { border-color: #1C2C4A; }
+        .color-accent { background-color: #A88A4F; }
+        .text-accent { color: #A88A4F; }
+        .text-secondary { color: #4A5568; }
+        
+        /* Definición de la variable de color para usar en opacidades de Tailwind */
+        .bg-primary { background-color: #1C2C4A; }
+
+        /* Fuentes */
+        .font-title { font-family: 'Playfair Display', serif; }
+        .font-subtitle { font-family: 'Montserrat', sans-serif; }
+        .font-body { font-family: 'Open Sans', sans-serif; }
+
+        /* ESTILO CORREGIDO: AHORA APUNTA A .PNG Y USA COLOR DE FONDO DE RESPALDO */
+        .hero-background {
+            background-image: url('placeholder-imagen-corporativa-sobria.png'); /* ¡CORREGIDO A .png! */
+            background-color: #1C2C4A; /* GARANTIZA FONDO OSCURO */
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body class="font-body antialiased bg-gray-50">
+
+    <header class="sticky top-0 z-50 pt-4"> 
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex justify-between items-center">
+            <a href="#" class="font-title text-2xl font-bold text-white tracking-wider">
+                Chocontá & Asociados
+            </a>
+
+            <div class="hidden lg:flex space-x-8 items-center">
+                <a href="#inicio" class="font-subtitle text-sm text-white hover:text-accent transition duration-300 uppercase tracking-wider">Inicio</a>
+                <a href="#firma" class="font-subtitle text-sm text-white hover:text-accent transition duration-300 uppercase tracking-wider">La Firma</a>
+                <a href="#juridicos" class="font-subtitle text-sm text-white hover:text-accent transition duration-300 uppercase tracking-wider">Servicios Jurídicos</a>
+                <a href="#contables" class="font-subtitle text-sm text-white hover:text-accent transition duration-300 uppercase tracking-wider">Servicios Contables</a>
+                <a href="#equipo" class="font-subtitle text-sm text-white hover:text-accent transition duration-300 uppercase tracking-wider">Equipo</a>
+                <a href="#contacto" class="font-subtitle text-sm text-white hover:text-accent transition duration-300 uppercase tracking-wider">Contacto</a>
+                <a href="#contacto" class="color-accent text-white font-subtitle text-sm px-6 py-3 rounded-sm shadow-md uppercase tracking-wider 
+                    transition-all duration-300 transform hover:-translate-y-1 hover:shadow-xl hover:brightness-110">
+                    Agendar Consulta Estratégica
+                </a>
+            </div>
+
+            <button class="lg:hidden text-white text-2xl" aria-label="Abrir Menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-background h-screen flex items-center">
+            <div class="w-full h-full flex items-center justify-center bg-gradient-to-br from-primary/[.75] to-primary/[.90]">
+                <div class="text-center max-w-4xl px-6 lg:px-0">
+                    <h1 class="font-title text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+                        Gestión Legal Sólida y Futuro Contable Optimizado.
+                    </h1>
+                    <p class="font-subtitle text-xl text-gray-200 mb-10 tracking-wide">
+                        Su aliado estratégico para una visión integral de su crecimiento empresarial y patrimonial.
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                        <a href="#contacto" class="color-accent text-white font-subtitle text-base px-10 py-4 rounded-sm shadow-xl uppercase tracking-wider
+                            transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl hover:brightness-110">
+                            <i class="fas fa-handshake mr-3"></i> Hablemos
+                        </a>
+                        <a href="#firma" class="font-subtitle text-base text-white border border-white px-10 py-4 rounded-sm uppercase tracking-wider
+                            transition duration-300 hover:bg-white hover:text-primary">
+                            Conozca nuestra filosofía
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="firma" class="py-24 bg-gray-50">
+            <div class="max-w-5xl mx-auto px-6 lg:px-8 text-center">
+                <h2 class="font-title text-4xl font-bold text-primary mb-4">
+                    Más que asesores, aliados estratégicos.
+                </h2>
+                <span class="block w-20 h-1 color-accent mx-auto mb-10"></span>
+                <p class="text-secondary text-lg leading-relaxed max-w-3xl mx-auto">
+                    En Chocontá & Asociados, entendemos que el éxito se construye sobre dos pilares inseparables: la protección legal inquebrantable de su patrimonio y la eficiencia tributaria y contable de sus operaciones. Nuestra firma, con una base de profesionalismo e integridad, ofrece la tranquilidad de contar con soluciones diseñadas para el presente y el futuro.
+                </p>
+                <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <div class="p-6 bg-white shadow-md transition duration-300 hover:shadow-xl">
+                        <i class="fas fa-gavel text-accent text-4xl mb-4"></i>
+                        <h3 class="font-subtitle text-xl text-primary mb-2">Integridad</h3>
+                        <p class="text-secondary text-sm">Ética absoluta en cada asesoría y gestión.</p>
+                    </div>
+                    <div class="p-6 bg-white shadow-md transition duration-300 hover:shadow-xl">
+                        <i class="fas fa-chart-line text-accent text-4xl mb-4"></i>
+                        <h3 class="font-subtitle text-xl text-primary mb-2">Estrategia</h3>
+                        <p class="text-secondary text-sm">Soluciones proactivas que impulsan el valor.</p>
+                    </div>
+                    <div class="p-6 bg-white shadow-md transition duration-300 hover:shadow-xl">
+                        <i class="fas fa-users text-accent text-4xl mb-4"></i>
+                        <h3 class="font-subtitle text-xl text-primary mb-2">Cercanía</h3>
+                        <p class="text-secondary text-sm">Trato humano y accesibilidad directa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <h2 class="font-title text-4xl font-bold text-primary mb-3 text-center">
+                    Servicios Dual Core: Ley y Número en Sinergia
+                </h2>
+                <p class="text-secondary text-center mb-16">
+                    Nuestra estructura de servicio garantiza que los desafíos legales se resuelvan con perspectiva fiscal y viceversa.
+                </p>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <div id="juridicos" class="color-primary text-white p-10 shadow-xl rounded-lg cursor-pointer
+                        transition-all duration-500 hover:shadow-2xl hover:bg-primary/95 border border-transparent hover:border-[#A88A4F]/30">
+                        <div class="flex items-start mb-6">
+                            <i class="fas fa-balance-scale text-accent text-5xl mr-5"></i>
+                            <h3 class="font-title text-4xl font-bold border-b border-accent pb-2">
+                                Soluciones Jurídicas
+                            </h3>
+                        </div>
+                        <p class="font-subtitle text-gray-300 mb-6">Mayerly Chocontá y su equipo, especializados en Derecho Patrimonial, Civil e Inmobiliario.</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-accent mr-3"></i> Derecho Civil y Patrimonial
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-accent mr-3"></i> Asesoría Inmobiliaria y Contratación
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-accent mr-3"></i> Constitución y Reforma Societaria
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-accent mr-3"></i> Litigios y Conciliación
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div id="contables" class="bg-gray-50 border-2 border-primary p-10 shadow-xl rounded-lg cursor-pointer
+                        transition-all duration-500 hover:shadow-2xl hover:bg-white border border-transparent hover:border-[#A88A4F]/30">
+                        <div class="flex items-start mb-6">
+                            <i class="fas fa-chart-bar text-primary text-5xl mr-5"></i>
+                            <h3 class="font-title text-4xl font-bold text-primary border-b border-accent pb-2">
+                                Estrategia Contable y Financiera
+                            </h3>
+                        </div>
+                        <p class="font-subtitle text-secondary mb-6">Andrea Chocontá, Contadora Pública experta en optimización tributaria y NIIF.</p>
+                        <ul class="space-y-3 text-secondary">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-accent mr-3"></i> Planeación y Optimización Tributaria
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-accent mr-3"></i> Contabilidad General y Reportes NIIF
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-accent mr-3"></i> Auditoría Interna y Revisoría Fiscal
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-accent mr-3"></i> Gestión de Nómina y Seguridad Social
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="text-center mt-16">
+                    <a href="#contacto" class="color-accent text-white font-subtitle text-lg px-12 py-4 rounded-sm shadow-lg uppercase tracking-wider
+                        transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl hover:brightness-110">
+                        Ver Todos los Servicios <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="equipo" class="py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+                <h2 class="font-title text-4xl font-bold text-primary mb-3">
+                    Liderazgo con visión humana
+                </h2>
+                <span class="block w-20 h-1 color-accent mx-auto mb-16"></span>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <div class="bg-white p-8 shadow-lg rounded-lg transition-all duration-300 hover:shadow-xl">
+                        <img class="w-32 h-32 rounded-full mx-auto mb-6 object-cover border-4 border-accent" src="placeholder-abogada.jpg" alt="Foto Mayerly Chocontá">
+                        <h3 class="font-title text-3xl text-primary font-bold mb-1">Mayerly Chocontá</h3>
+                        <p class="font-subtitle text-accent text-lg mb-4">Socia Fundadora | Abogada Especializada</p>
+                        <p class="text-secondary">Especialista en Derecho Civil, Inmobiliario y Corporativo. Lidera la protección legal del patrimonio de nuestros clientes.</p>
+                    </div>
+
+                    <div class="bg-white p-8 shadow-lg rounded-lg transition-all duration-300 hover:shadow-xl">
+                        <img class="w-32 h-32 rounded-full mx-auto mb-6 object-cover border-4 border-accent" src="andrea.png" alt="Foto Andrea Chocontá">
+                        <h3 class="font-title text-3xl text-primary font-bold mb-1">Andrea Chocontá</h3>
+                        <p class="font-subtitle text-accent text-lg mb-4">Socia | Contadora Pública</p>
+                        <p class="text-secondary">Experta en Planeación Tributaria, NIIF y Estrategia Financiera. Asegura la optimización fiscal y el cumplimiento contable.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-20 color-primary text-white">
+            <div class="max-w-5xl mx-auto px-6 lg:px-8 text-center">
+                <h2 class="font-title text-4xl font-bold mb-4">
+                    Comience su Gestión Integral Hoy.
+                </h2>
+                <p class="font-subtitle text-gray-300 mb-8 text-lg">
+                    Agende una consulta estratégica y descubra la sinergia de proteger y optimizar su futuro.
+                </p>
+                <a href="mailto:contacto@chocontaasociados.com" class="color-accent text-white font-subtitle text-xl px-16 py-4 rounded-sm shadow-lg uppercase tracking-wider
+                    transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl hover:brightness-110">
+                    Solicitar Consulta
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="color-primary pt-16 pb-8 text-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-10">
+            <div class="md:col-span-1">
+                <a href="#" class="font-title text-3xl font-bold text-white tracking-wider mb-2 block">
+                    Chocontá & Asociados
+                </a>
+                <p class="text-gray-400 text-sm">Gestión Legal y Contable Integral.</p>
+                <div class="flex space-x-4 mt-6">
+                    <a href="#" class="text-gray-400 hover:text-accent transition duration-300"><i class="fab fa-linkedin text-xl"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-accent transition duration-300"><i class="fab fa-facebook-square text-xl"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="font-subtitle text-lg text-accent mb-4 uppercase">Contacto</h4>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li><i class="fas fa-map-marker-alt mr-2"></i> Calle 16B # 13 - 11, Fusagasugá</li>
+                    <li><i class="fas fa-phone mr-2"></i> +57 301 2304799</li>
+                    <li><i class="fas fa-envelope mr-2"></i> gradivacolombia@gmail.com</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-subtitle text-lg text-accent mb-4 uppercase">La Firma</h4>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li><a href="#firma" class="hover:text-white transition duration-300">Nuestra Filosofía</a></li>
+                    <li><a href="#equipo" class="hover:text-white transition duration-300">Conozca el Equipo</a></li>
+                    <li><a href="#servicios" class="hover:text-white transition duration-300">Áreas de Práctica</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-300">Trabaje con Nosotros</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-subtitle text-lg text-accent mb-4 uppercase">Boletín Legal/Fiscal</h4>
+                <p class="text-gray-400 text-sm mb-3">Suscríbase a nuestros análisis estratégicos.</p>
+                <form>
+                    <input type="email" placeholder="Su Correo Electrónico" class="w-full p-3 mb-3 bg-white text-primary text-sm rounded-sm focus:ring-accent focus:border-accent border-none">
+                    <button type="submit" class="w-full color-accent text-white font-subtitle text-sm py-3 rounded-sm
+                        transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg hover:brightness-110">
+                        Suscribirme
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-500 text-xs">
+            &copy; 2025 Chocontá & Asociados. Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>
